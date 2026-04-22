@@ -1,0 +1,44 @@
+[debug] [2026-04-09T15:35:45.664Z] ----------------------------------------------------------------------
+[debug] [2026-04-09T15:35:45.670Z] Command:       E:\‏‏Smart-Lab-Management-System - نسخة\node.exe C:\Users\YSF\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-04-09T15:35:45.671Z] CLI Version:   15.13.0
+[debug] [2026-04-09T15:35:45.671Z] Platform:      win32
+[debug] [2026-04-09T15:35:45.671Z] Node Version:  v24.14.1
+[debug] [2026-04-09T15:35:45.672Z] Time:          Thu Apr 09 2026 18:35:45 GMT+0300 (التوقيت العربي الرسمي)
+[debug] [2026-04-09T15:35:45.672Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  E:\management-system
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-04-09T15:35:57.416Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-09T15:35:57.417Z] > authorizing via signed-in user (aljorani2005y@gmail.com)
+[debug] [2026-04-09T15:35:57.419Z] Checked if tokens are valid: true, expires at: 1775751249060
+[debug] [2026-04-09T15:35:57.419Z] Checked if tokens are valid: true, expires at: 1775751249060
+[debug] [2026-04-09T15:35:57.421Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/availableProjects pageSize=100
+[debug] [2026-04-09T15:35:58.549Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/availableProjects 200
+[debug] [2026-04-09T15:35:58.549Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/availableProjects [omitted]
+[debug] [2026-04-09T15:35:58.884Z] Checked if tokens are valid: true, expires at: 1775751249060
+[debug] [2026-04-09T15:35:58.884Z] Checked if tokens are valid: true, expires at: 1775751249060
+[debug] [2026-04-09T15:35:58.884Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0048489730:addFirebase [none]
+[debug] [2026-04-09T15:35:59.503Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0048489730:addFirebase 403
+[debug] [2026-04-09T15:35:59.504Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0048489730:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-04-09T15:35:59.507Z] Request to https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0048489730:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2026-04-09T15:36:00.333Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/gen-lang-client-0048489730:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\YSF\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\YSF\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:333:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
